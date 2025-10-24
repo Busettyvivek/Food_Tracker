@@ -1,0 +1,28 @@
+*{
+    padding: 0;
+    color: white;
+    background-color: black;
+}
+
+.container{
+    border: 1px solid black;
+    width: 50%;
+    margin-left: 50%;
+    padding-left: 10px;
+    margin-top: 100px;
+}
+
+.up-btn-container{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    display:inline-flex
+}
+
+.up-btn{
+    border: none;
+    border-radius: 10px;
+    padding: 8px 50px ;
+    background-color: white;
+    color: black;
+}
